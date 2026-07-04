@@ -18,5 +18,5 @@
 ## Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,html,css,c,git,arduino" />
+  <img src="https://skillicons.dev/icons?i=c,c++,arduino,html,css,js,nodejs,git" />
 </p>
