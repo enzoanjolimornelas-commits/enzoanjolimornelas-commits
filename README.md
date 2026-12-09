@@ -27,11 +27,3 @@ const enzo = {
  
 </div>
  
-## 📊 Meu GitHub
- 
-<div align="center">
- 
-<img src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="Sequência de contribuições no GitHub" />
- 
-</div>
- 
